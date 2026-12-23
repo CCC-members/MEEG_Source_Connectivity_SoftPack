@@ -89,7 +89,7 @@ Nw                    = 1;                              % Number of slepian wind
 parcels           = [];
 counter               = 1;
 for ii = 1:3:length(Kecog)
-    parcels{counter} = [ii;ii+1;ii+1];
+    parcels{counter} = [ii;ii+1;ii+2];
     counter = counter + 1;
 end
 [s2j,sigma2j_post]    = sSSBLpp_ultralarge(Svv,Kecog,parcels);

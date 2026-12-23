@@ -107,7 +107,7 @@ disp('ECoG activation leakage module...');
 nonovgroups           = [];
 counter               = 1;
 for ii = 1:3:length(Kecog)
-    nonovgroups{counter} = [ii;ii+1;ii+1];
+    nonovgroups{counter} = [ii;ii+1;ii+2];
     counter = counter + 1;
 end
                        waitbar(3/4,process_waitbar,strcat('ENET-SSBL...' ));
