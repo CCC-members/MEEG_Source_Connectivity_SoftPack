@@ -107,7 +107,7 @@ if (IsCurv == 0)
     end
     Sjj      = Tjv(indms,:)*Svv*Tjv(indms,:)';
     Sjj      = (Sjj + Sjj')/2;
-    Sjj      = Sjj*sqrt(scaleSvv)/(scaleKe);
+    Sjj      = Sjj*scaleSvv/(scaleKe^2);
 elseif (IsCurv == 1)
     Tjv_giri     = squeeze(Tjv(:,:,1));
     Tjv_sulc     = squeeze(Tjv(:,:,2));
